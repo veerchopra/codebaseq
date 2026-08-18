@@ -7,5 +7,7 @@ chromadb==0.5.20
 python-dotenv==1.0.1
 tiktoken==0.8.0
 
-# Only needed if EMBEDDING_BACKEND=local in .env
-# sentence-transformers==3.3.1
+# Only needed if EMBEDDING_BACKEND=local in .env.
+# Use the langchain_community wrapper, not langchain-huggingface: that package
+# now requires langchain-core 1.x and conflicts with the 0.3.x pins above.
+# sentence-transformers==5.7.0
